@@ -1,0 +1,6 @@
+[
+  {"ma": "DH001", "khach": "Lan", "thanh_pho": "Hà Nội", "san_pham": "Bàn phím cơ", "so_luong": 1, "tong": 890000},
+  {"ma": "DH002", "khach": "Minh", "thanh_pho": "TP.HCM", "san_pham": "Chuột không dây", "so_luong": 2, "tong": 700000},
+  {"ma": "DH003", "khach": "Lan", "thanh_pho": "Hà Nội", "san_pham": "Tai nghe", "so_luong": 1, "tong": 590000},
+  {"ma": "DH004", "khach": "Hoa", "thanh_pho": "Đà Nẵng", "san_pham": "Bàn phím cơ", "so_luong": 1, "tong": 890000}
+]
